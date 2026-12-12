@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#e8e2d8"/>
+  <circle cx="620" cy="140" r="85" fill="#d6cbb9"/>
+  <path d="M90 380 Q260 220 430 340 T730 270 L730 500 L90 500 Z" fill="#c7b9a5"/>
+  <rect x="110" y="95" width="220" height="12" rx="6" fill="#8f7e6b"/>
+  <rect x="110" y="122" width="150" height="10" rx="5" fill="#aba090"/>
+  <text x="110" y="445" font-family="Georgia, serif" font-style="italic" font-size="24" fill="#3a3530">Quiet Morning Notes</text>
+</svg>

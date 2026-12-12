@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#dfe4dc"/>
+  <rect x="120" y="110" width="260" height="270" rx="28" fill="#c6d0c1"/>
+  <rect x="420" y="150" width="260" height="230" rx="28" fill="#b4c0ae"/>
+  <circle cx="550" cy="255" r="56" fill="#eef2ec"/>
+  <text x="120" y="440" font-family="Georgia, serif" font-style="italic" font-size="24" fill="#2f382c">Simple Everyday Habits</text>
+</svg>

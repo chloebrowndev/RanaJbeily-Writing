@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#e6e1dc"/>
+  <path d="M140 360 C240 160, 520 160, 660 360" fill="none" stroke="#8e8277" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="400" cy="210" r="44" fill="#cfc6bd"/>
+  <rect x="260" y="320" width="280" height="14" rx="7" fill="#a89d92"/>
+  <text x="140" y="440" font-family="Georgia, serif" font-style="italic" font-size="24" fill="#35302c">Learning Out Loud</text>
+</svg>
