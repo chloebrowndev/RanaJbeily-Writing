@@ -1,0 +1,87 @@
+{
+  "articles": [
+    {
+      "id": "001",
+      "title": "Whispers of Quiet Mornings",
+      "article_type": "Reflection",
+      "date_published": "2026-11-18",
+      "image": "assets/art-001.svg",
+      "excerpt": "Why starting the day slowly with a warm cup and no rush helps me hear my own thoughts clearly.",
+      "content": "I used to think a good morning meant checking messages right away and planning every single minute. Lately, I have been trying something much simpler: sitting quietly for ten minutes before looking at a screen.\n\nYou do not need big life changes to feel a small shift in mood. Sometimes just noticing the light coming through the window and taking a slow breath is enough to start gently.",
+      "likes": [
+        {
+          "full_name": "Nour Haddad",
+          "created_at": "2026-11-19"
+        }
+      ],
+      "comments": [
+        {
+          "id": "c-101",
+          "full_name": "Maya Khoury",
+          "text": "So simple and true. I really like how easy this is to read.",
+          "created_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "title": "Why I Keep My Writing Simple",
+      "article_type": "Personal",
+      "date_published": "2026-11-24",
+      "image": "assets/art-004.svg",
+      "excerpt": "Big words never made an idea feel closer to me. Plain language feels honest, warm, and real.",
+      "content": "When I first thought about writing a blog, I worried that my sentences sounded too ordinary. I wondered if I should search for fancier words to sound more 'serious'.\n\nThen I realized I want this space to feel like a conversation between friends. If an idea is clear in plain words, it reaches people much faster without making anyone feel left out.",
+      "likes": [
+        {
+          "full_name": "Karim Mansour",
+          "created_at": "2026-11-25"
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "003",
+      "title": "Learning Things One Step at a Time",
+      "article_type": "Learning",
+      "date_published": "2026-11-29",
+      "image": "assets/art-003.svg",
+      "excerpt": "You do not have to be an expert before you begin exploring a new topic or sharing what you notice.",
+      "content": "A lot of people wait until they know everything before they speak or write. If I waited for that, I would probably never start.\n\nBeing a beginner has its own quiet joy. You get to ask basic questions, make small mistakes, and celebrate tiny discoveries along the way.",
+      "likes": [],
+      "comments": []
+    },
+    {
+      "id": "004",
+      "title": "Small Habits That Stay With Me",
+      "article_type": "Lifestyle",
+      "date_published": "2026-12-03",
+      "image": "assets/art-002.svg",
+      "excerpt": "Gentle daily routines that fit real life instead of demanding perfection every single day.",
+      "content": "Strict routines often fall apart the moment a busy day happens. Gentle habits work better because they bend without breaking.\n\nWriting two lines in a notebook, stepping outside for fresh air, or tidying one small corner before sleep—tiny actions add up softly.",
+      "likes": [],
+      "comments": []
+    },
+    {
+      "id": "005",
+      "title": "Looking at the Sea When Words Feel Stuck",
+      "article_type": "Reflection",
+      "date_published": "2026-12-07",
+      "image": "assets/art-005.svg",
+      "excerpt": "Stepping away from a blank page often brings back the exact thought I was searching for.",
+      "content": "Whenever I stare at a blank screen trying to force a sentence, nothing comes out. Walking outside and watching movement—waves, clouds, people passing by—resets my mind.\n\nIdeas usually arrive when I stop chasing them so hard.",
+      "likes": [],
+      "comments": []
+    },
+    {
+      "id": "006",
+      "title": "An Open Invitation to Anyone Reading",
+      "article_type": "Community",
+      "date_published": "2026-12-10",
+      "image": "assets/art-006.svg",
+      "excerpt": "No matter your age, background, or how much you already know, you belong in this conversation.",
+      "content": "This blog is not a classroom and you never need a special title to read or leave a note here.\n\nWhether you read one paragraph or a whole post, I am grateful you stopped by. Share your name on a like or comment whenever a thought resonates with you.",
+      "likes": [],
+      "comments": []
+    }
+  ]
+}

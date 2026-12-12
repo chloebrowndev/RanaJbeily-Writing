@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Backend Admin — Rana Jbeily Blog</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-frame">
+    <header class="site-header">
+      <a href="index.html" class="brand-logo italic-brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Rana Jbeily Blog</span>
+      </a>
+      <nav class="nav-pill" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Homepage</a>
+        <a href="about.html" class="nav-link">About me</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <a href="admin.html" class="admin-pill active">Admin Access</a>
+    </header>
+
+    <main class="admin-layout">
+      <div class="admin-top-bar">
+        <div>
+          <span class="eyebrow">Backend Admin Access</span>
+          <h1 class="admin-title italic-brand">Rana Jbeily Blog</h1>
+        </div>
+        <div class="admin-actions-right">
+          <span id="backendStatusBadge" class="status-badge">Checking database...</span>
+          <button type="button" id="resetSeedBtn" class="btn-secondary">Reset Sample DB</button>
+        </div>
+      </div>
+
+      <section id="adminLoginBox" class="admin-login-card">
+        <h2>Admin Sign-In</h2>
+        <p class="muted-note">Enter passcode (<code>rana2026</code>) to submit, update, or delete articles and manage likes and comments.</p>
+        <form id="adminLoginForm" class="inline-name-form">
+          <input type="password" id="adminPasscodeInput" class="text-input" placeholder="Passcode (rana2026)" required />
+          <button type="submit" class="btn-dark">Unlock Admin</button>
+        </form>
+        <p id="loginError" class="error-msg" aria-live="polite"></p>
+      </section>
+
+      <section id="adminWorkspace" class="admin-workspace" hidden>
+        <div class="admin-grid">
+          <div class="admin-form-card">
+            <h2 id="formHeading">Submit New Article</h2>
+            <form id="articleForm" class="admin-form">
+              <input type="hidden" id="editArticleId" />
+
+              <label class="field-label" for="artTitle">Article Title</label>
+              <input type="text" id="artTitle" class="text-input" required />
+
+              <div class="two-col-fields">
+                <div>
+                  <label class="field-label" for="artType">Type of Article</label>
+                  <select id="artType" class="select-input" required>
+                    <option value="Reflection">Reflection</option>
+                    <option value="Personal">Personal</option>
+                    <option value="Learning">Learning</option>
+                    <option value="Lifestyle">Lifestyle</option>
+                    <option value="Community">Community</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="field-label" for="artDate">Date Published</label>
+                  <input type="date" id="artDate" class="text-input" required />
+                </div>
+              </div>
+
+              <label class="field-label" for="artImage">Image Path or Data URL</label>
+              <input type="text" id="artImage" class="text-input" value="assets/art-001.svg" required />
+
+              <label class="field-label" for="artImageFile">Or Choose Image File</label>
+              <input type="file" id="artImageFile" class="file-input" accept="image/*" />
+
+              <label class="field-label" for="artExcerpt">Short Summary</label>
+              <textarea id="artExcerpt" class="textarea-input" rows="2" required></textarea>
+
+              <label class="field-label" for="artContent">Full Article Content</label>
+              <textarea id="artContent" class="textarea-input" rows="6" required></textarea>
+
+              <div class="form-btn-row">
+                <button type="submit" id="saveArticleBtn" class="btn-dark">Publish Article</button>
+                <button type="button" id="cancelEditBtn" class="btn-secondary" hidden>Cancel Edit</button>
+              </div>
+              <p id="adminFormMessage" class="status-msg" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="admin-list-card">
+            <h2>Published Articles (<span id="adminArticleCount">0</span>)</h2>
+            <div id="adminArticlesList" class="admin-articles-list"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="italic-brand footer-brand">Rana Jbeily Blog</p>
+      <p class="muted-note">Simple words, open hearts, and learning together in Lebanon.</p>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

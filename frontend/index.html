@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rana Jbeily Blog — Homepage</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-frame">
+    <header class="site-header">
+      <a href="index.html" class="brand-logo italic-brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Rana Jbeily Blog</span>
+      </a>
+      <nav class="nav-pill" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link active">Homepage</a>
+        <a href="about.html" class="nav-link">About me</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <a href="admin.html" class="admin-pill">Admin Access</a>
+    </header>
+
+    <section class="editorial-hero" aria-label="Featured Articles">
+      <div class="hero-col-left" id="heroLeftStack"></div>
+      <div class="hero-col-center" id="heroCenterFeature"></div>
+      <div class="hero-col-right">
+        <div class="hero-intro">
+          <p class="hero-intro-text">
+            Welcome to <em class="italic-inline">Rana Jbeily Blog</em>: a quiet place of simple words, gentle reflections, and everyday learning. No difficult language—just honest thoughts shared openly.
+          </p>
+          <div class="hero-actions-row">
+            <a href="#articles-stream" class="btn-dark">Read Articles</a>
+            <a href="about.html" class="circle-btn" aria-label="About Rana">About</a>
+          </div>
+        </div>
+        <div id="heroRightCard"></div>
+      </div>
+    </section>
+
+    <main id="articles-stream" class="articles-stream-section">
+      <div class="stream-header">
+        <div>
+          <span class="eyebrow">All Articles</span>
+          <h1 class="stream-title italic-brand">Rana Jbeily Blog</h1>
+        </div>
+        <select id="typeFilter" class="select-input" aria-label="Filter by type">
+          <option value="All">All Types</option>
+          <option value="Reflection">Reflection</option>
+          <option value="Personal">Personal</option>
+          <option value="Learning">Learning</option>
+          <option value="Lifestyle">Lifestyle</option>
+          <option value="Community">Community</option>
+        </select>
+      </div>
+
+      <div id="articlesList" class="articles-grid" aria-live="polite"></div>
+
+      <div class="see-more-wrap">
+        <button type="button" id="seeMoreBtn" class="btn-secondary">See more articles</button>
+        <p id="streamCountNote" class="muted-note"></p>
+      </div>
+    </main>
+
+    <div id="articleModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-panel">
+        <div class="modal-top">
+          <span id="modalMeta" class="modal-meta"></span>
+          <button type="button" id="closeModalBtn" class="icon-close" aria-label="Close article">&times;</button>
+        </div>
+        <img id="modalImage" src="" alt="" class="modal-cover-img" />
+        <h2 id="modalTitle" class="modal-title italic-brand"></h2>
+        <div id="modalBody" class="modal-body"></div>
+
+        <div class="interaction-box">
+          <div class="interaction-header">
+            <h3>Likes (<span id="modalLikeCount">0</span>)</h3>
+            <span class="hint-text">Enter your full name to like</span>
+          </div>
+          <form id="likeForm" class="inline-name-form">
+            <input type="text" id="likeFullName" class="text-input" placeholder="Your full name" required maxlength="80" />
+            <button type="submit" class="btn-dark">Like</button>
+          </form>
+          <div id="likesList" class="name-chips"></div>
+        </div>
+
+        <div class="interaction-box">
+          <div class="interaction-header">
+            <h3>Comments (<span id="modalCommentCount">0</span>)</h3>
+            <span class="hint-text">Add your full name to leave a comment</span>
+          </div>
+          <form id="commentForm" class="comment-stack-form">
+            <input type="text" id="commentFullName" class="text-input" placeholder="Your full name" required maxlength="80" />
+            <textarea id="commentText" class="textarea-input" rows="3" placeholder="Write a simple, friendly thought..." required maxlength="600"></textarea>
+            <button type="submit" class="btn-dark">Post Comment</button>
+          </form>
+          <div id="commentsList" class="comments-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <p class="italic-brand footer-brand">Rana Jbeily Blog</p>
+      <p class="muted-note">Simple words, open hearts, and learning together in Lebanon.</p>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
